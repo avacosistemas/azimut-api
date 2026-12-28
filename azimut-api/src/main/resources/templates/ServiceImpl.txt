@@ -1,0 +1,22 @@
+package ar.com.avaco.{cliente}.service;
+
+import javax.annotation.Resource;
+
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import ar.com.avaco.fwk.core.component.service.NJBaseService;
+import ar.com.avaco.azimut.domain.{entity};
+import ar.com.avaco.azimut.repository.{entity}Repository;
+
+@Transactional
+@Service("{entityMinuscula}Service")
+public class {entity}ServiceImpl extends NJBaseService<Long, {entity}, {entity}Repository> implements {entity}Service {
+
+	@Resource(name = "{entityMinuscula}Repository")
+	void setRepository({entity}Repository {entityMinuscula}Repository) {
+		this.repository = {entityMinuscula}Repository;
+	}
+
+}
+

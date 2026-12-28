@@ -1,0 +1,7 @@
+package ar.com.avaco.{cliente}.dto;
+
+import ar.com.avaco.fwk.core.component.dto.entity.DTOAuditableEntity;
+
+public class {entity}PostPutDTO {
+
+}

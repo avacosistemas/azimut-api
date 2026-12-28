@@ -1,0 +1,8 @@
+package ar.com.avaco.{cliente}.service;
+
+import ar.com.avaco.fwk.core.component.service.NJService;
+import ar.com.avaco.azimut.domain.{entity};
+
+public interface {entity}Service extends NJService<Long, {entity}> {
+
+}

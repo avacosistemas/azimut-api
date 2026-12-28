@@ -1,0 +1,8 @@
+package ar.com.avaco.{cliente}.repository;
+
+import ar.com.avaco.fwk.core.component.repository.NJRepository;
+import ar.com.avaco.azimut.domain.{entity};
+
+public interface {entity}Repository extends NJRepository<Long, {entity}>, {entity}RepositoryCustom {
+
+}

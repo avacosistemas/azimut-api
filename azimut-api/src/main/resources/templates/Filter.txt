@@ -1,0 +1,17 @@
+package ar.com.avaco.azimut.domain.filter;
+
+import ar.com.avaco.azimut.dto.filter.{entity}FilterDTO;
+import ar.com.avaco.fwk.core.domain.filter.AbstractFilter;
+
+public class {entity}Filter extends AbstractFilter {
+
+	public {entity}Filter() {
+	}
+
+	public {entity}Filter({entity}FilterDTO {entityMinuscula}FilterDTO) {
+		super({entityMinuscula}FilterDTO.getPageSize(), {entityMinuscula}FilterDTO.getPage(),
+				{entityMinuscula}FilterDTO.getAsc(), {entityMinuscula}FilterDTO.getIdx());
+		modelMapper.map({entityMinuscula}FilterDTO, this);
+	}
+
+}

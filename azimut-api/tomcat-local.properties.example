@@ -1,0 +1,2 @@
+# Ruta de la instalación local de Tomcat. Usar / como separador en Windows.
+tomcat.home=C:/software/apache-tomcat-8.5.32

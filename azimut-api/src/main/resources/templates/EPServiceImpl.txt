@@ -1,0 +1,29 @@
+package ar.com.avaco.{cliente}.epservice;
+
+import javax.annotation.Resource;
+
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import ar.com.avaco.azimut.domain.{entity};
+import ar.com.avaco.azimut.service.{entity}Service;
+import ar.com.avaco.azimut.dto.{entity}DTO;
+import ar.com.avaco.azimut.epservice.{entity}EPService;
+import ar.com.avaco.fwk.core.component.epservice.CRUDEPBaseService;
+
+@Transactional
+@Service("{entityMinuscula}EPService")
+public class {entity}EPServiceImpl extends CRUDEPBaseService<Long, {entity}DTO, {entity}, {entity}Service>
+		implements {entity}EPService {
+
+	public {entity}EPServiceImpl() {
+		super({entity}.class, {entity}DTO.class);
+	}
+
+	@Override
+	@Resource(name = "{entityMinuscula}Service")
+	protected void setService({entity}Service service) {
+		this.service = service;
+	}
+
+}
